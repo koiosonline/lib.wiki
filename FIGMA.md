@@ -1,3 +1,3 @@
 [Getting started](#)
->  [Global Design System](#)
->  [Components](#)
+* [Global Design System](#)
+* [Components](#)
